@@ -83,6 +83,13 @@ Titi's Kitchen stays as the running example in code samples. Full rules are in [
 [Assignment 04 — The Portfolio Contact Desk](100L-S1/assignments/assignment-04.md) ·
 [Printable brief](100L-S1/assignments/assignment-04.pdf).
 
+100L S1 Week 08, *CSS I — Fundamentals*: [Pre-read](100L-S1/week-08/pre-read.md)
+([PDF](100L-S1/week-08/pre-read.pdf)) ·
+[Class notes](100L-S1/week-08/class-notes.md) ([PDF](100L-S1/week-08/class-notes.pdf)) ·
+[Interactive class presentation](100L-S1/week-08/class-notes.html) ·
+[Assignment 05 — Give Your Portfolio a Visual Foundation](100L-S1/assignments/assignment-05.md) ·
+[Printable brief](100L-S1/assignments/assignment-05.pdf).
+
 ### HTML class presentations
 
 Download `class-notes.html` and open it in a modern browser; GitHub's file view shows the source.
