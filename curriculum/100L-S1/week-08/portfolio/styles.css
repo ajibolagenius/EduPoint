@@ -1,0 +1,25 @@
+* {
+    color: black !important;
+}
+
+h1 {
+    color: #fa0000 !important;
+}
+
+h2 {
+    color: darkslateblue;
+    background-color: bisque;
+    font-size: small;
+}
+
+.avatar {
+    border: 1px solid dodgerblue;
+}
+
+#foot {
+    border-top: 2px solid tomato;
+    border-bottom: 2px solid tomato;
+    /* color: #00 00 00 */
+}
+
+/* RGB */
