@@ -90,6 +90,13 @@ Titi's Kitchen stays as the running example in code samples. Full rules are in [
 [Assignment 05 — Give Your Portfolio a Visual Foundation](100L-S1/assignments/assignment-05.md) ·
 [Printable brief](100L-S1/assignments/assignment-05.pdf).
 
+100L S1 Week 09, *CSS II — Layout*: [Pre-read](100L-S1/week-09/pre-read.md)
+([PDF](100L-S1/week-09/pre-read.pdf)) ·
+[Class notes](100L-S1/week-09/class-notes.md) ([PDF](100L-S1/week-09/class-notes.pdf)) ·
+[Interactive class presentation](100L-S1/week-09/class-notes.html) ·
+[Assignment 06 — Make Your Portfolio Responsive](100L-S1/assignments/assignment-06.md) ·
+[Printable brief](100L-S1/assignments/assignment-06.pdf).
+
 ### HTML class presentations
 
 Download `class-notes.html` and open it in a modern browser; GitHub's file view shows the source.
